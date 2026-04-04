@@ -1,6 +1,6 @@
 # Fine-Tuning a Transformer Model for Token Classification (Chunking)
 
-This repository contains the implementation for **Assignment NLP – 5**, completed as part of a Data Science Internship. The objective of this project is to build and fine-tune a transformer model to perform Chunking (Phrase Detection) using token classification techniques.
+This repository contains the implementation for **Assignment NLP – 5**, completed as part of a Gen AI Internship. The objective of this project is to build and fine-tune a transformer model to perform Chunking (Phrase Detection) using token classification techniques.
 
 ## 🎯 Objective
 To fine-tune a pre-trained transformer model (`DistilBERT`) on a token classification task, handling dataset preprocessing, subword tokenization alignment, model training, evaluation, and custom sentence inference.
@@ -57,4 +57,4 @@ The model successfully groups tokens into grammatical phrases on unseen text.
 The primary challenge was ensuring sequence labels correctly aligned with WordPiece subword tokens. Using `seqeval` instead of standard accuracy was also vital, as standard accuracy is heavily skewed by the dominant "O" (Outside) tags in sequence labeling tasks.
 
 ---
-*Developed as part of the Data Science Internship Tasks (February 2026).*
+*Developed as part of the Gen AI Internship Tasks (February 2026).*
